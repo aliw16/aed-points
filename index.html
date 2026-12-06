@@ -183,6 +183,7 @@
     <div class="header-right">
       <span class="last-updated" id="last-updated"></span>
       <button class="refresh-btn" onclick="loadData()">&#8635; Refresh</button>
+      <a href="requests.html" class="admin-link" style="color:white;text-decoration:underline">Missing points?</a>
       <button class="admin-link" onclick="openAdminGate()" aria-label="Open admin">owner</button>
     </div>
   </div>
@@ -283,6 +284,7 @@
         <div><div class="admin-title">Admin Dashboard</div><div class="admin-sub">Member export and outreach helper.</div></div>
         <button class="back-btn" onclick="closeAdmin()">&#8249; Logout</button>
       </div>
+      <p><a href="requests-admin.html" class="admin-btn primary" style="display:inline-block;text-decoration:none">Review missing-point requests</a></p>
       <div class="admin-grid" id="admin-stats"></div>
       <div class="admin-controls">
         <select id="admin-filter" class="admin-field" onchange="setAdminFilter(this.value)">
